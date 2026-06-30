@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="1">
+    <record id="crm_stage_new_request" model="crm.stage">
+        <field name="name">New request</field>
+        <field name="sequence">1</field>
+    </record>
+
+    <record id="crm_stage_discovery_call" model="crm.stage">
+        <field name="name">Discovery call</field>
+        <field name="sequence">2</field>
+    </record>
+
+    <record id="crm_stage_needs_defined" model="crm.stage">
+        <field name="name">Needs defined</field>
+        <field name="sequence">3</field>
+    </record>
+
+    <record id="crm_stage_proposal_sent" model="crm.stage">
+        <field name="name">Proposal sent</field>
+        <field name="sequence">4</field>
+    </record>
+
+    <record id="crm_stage_negotiation" model="crm.stage">
+        <field name="name">Negotiation</field>
+        <field name="sequence">5</field>
+    </record>
+
+    <record id="crm_stage_won" model="crm.stage">
+        <field name="name">Won</field>
+        <field name="sequence">6</field>
+        <field name="is_won">True</field>
+        <field name="fold">True</field>
+    </record>
+
+    <record id="crm_stage_lost" model="crm.stage">
+        <field name="name">Lost</field>
+        <field name="sequence">7</field>
+        <field name="fold">True</field>
+    </record>
+
+    <record id="crm_tag_branding" model="crm.tag">
+        <field name="name">Branding</field>
+        <field name="color">1</field>
+    </record>
+
+    <record id="crm_tag_web_design" model="crm.tag">
+        <field name="name">Web Design</field>
+        <field name="color">2</field>
+    </record>
+
+    <record id="crm_tag_ux_ui" model="crm.tag">
+        <field name="name">UX/UI</field>
+        <field name="color">3</field>
+    </record>
+
+    <record id="crm_tag_packaging" model="crm.tag">
+        <field name="name">Packaging</field>
+        <field name="color">4</field>
+    </record>
+
+    <record id="crm_tag_retainer" model="crm.tag">
+        <field name="name">Retainer</field>
+        <field name="color">5</field>
+    </record>
+
+    <record id="crm_tag_urgent" model="crm.tag">
+        <field name="name">Urgent</field>
+        <field name="color">6</field>
+    </record>
+
+    <record id="crm_tag_high_value" model="crm.tag">
+        <field name="name">High Value</field>
+        <field name="color">7</field>
+    </record>
+
+    <record id="partner_company_valencia_coffee_lab" model="res.partner">
+        <field name="name">Valencia Coffee Lab</field>
+        <field name="company_type">company</field>
+        <field name="is_company">True</field>
+        <field name="email">hello@valenciacoffeelab.example</field>
+        <field name="phone">+34 960 100 101</field>
+        <field name="website">https://valenciacoffeelab.example</field>
+        <field name="city">Valencia</field>
+    </record>
+
+    <record id="partner_contact_valencia_coffee_lab" model="res.partner">
+        <field name="name">Sofia Ramos</field>
+        <field name="parent_id" ref="partner_company_valencia_coffee_lab"/>
+        <field name="email">sofia@valenciacoffeelab.example</field>
+        <field name="phone">+34 960 100 102</field>
+        <field name="function">Marketing Manager</field>
+    </record>
+
+    <record id="partner_company_nova_architecture_studio" model="res.partner">
+        <field name="name">Nova Architecture Studio</field>
+        <field name="company_type">company</field>
+        <field name="is_company">True</field>
+        <field name="email">contact@novaarchitecture.example</field>
+        <field name="phone">+34 931 200 201</field>
+        <field name="website">https://novaarchitecture.example</field>
+        <field name="city">Barcelona</field>
+    </record>
+
+    <record id="partner_contact_nova_architecture_studio" model="res.partner">
+        <field name="name">Daniel Costa</field>
+        <field name="parent_id" ref="partner_company_nova_architecture_studio"/>
+        <field name="email">daniel@novaarchitecture.example</field>
+        <field name="phone">+34 931 200 202</field>
+        <field name="function">Operations Director</field>
+    </record>
+
+    <record id="partner_company_luna_cosmetics" model="res.partner">
+        <field name="name">Luna Cosmetics</field>
+        <field name="company_type">company</field>
+        <field name="is_company">True</field>
+        <field name="email">hello@lunacosmetics.example</field>
+        <field name="phone">+34 911 300 301</field>
+        <field name="website">https://lunacosmetics.example</field>
+        <field name="city">Madrid</field>
+    </record>
+
+    <record id="partner_contact_luna_cosmetics" model="res.partner">
+        <field name="name">Paula Ibarra</field>
+        <field name="parent_id" ref="partner_company_luna_cosmetics"/>
+        <field name="email">paula@lunacosmetics.example</field>
+        <field name="phone">+34 911 300 302</field>
+        <field name="function">Brand Lead</field>
+    </record>
+
+    <record id="partner_company_terra_events" model="res.partner">
+        <field name="name">Terra Events</field>
+        <field name="company_type">company</field>
+        <field name="is_company">True</field>
+        <field name="email">hola@terraevents.example</field>
+        <field name="phone">+34 944 400 401</field>
+        <field name="website">https://terraevents.example</field>
+        <field name="city">Bilbao</field>
+    </record>
+
+    <record id="partner_contact_terra_events" model="res.partner">
+        <field name="name">Marta Vega</field>
+        <field name="parent_id" ref="partner_company_terra_events"/>
+        <field name="email">marta@terraevents.example</field>
+        <field name="phone">+34 944 400 402</field>
+        <field name="function">Event Director</field>
+    </record>
+
+    <record id="partner_company_blue_retail_group" model="res.partner">
+        <field name="name">Blue Retail Group</field>
+        <field name="company_type">company</field>
+        <field name="is_company">True</field>
+        <field name="email">info@blueretail.example</field>
+        <field name="phone">+34 955 500 501</field>
+        <field name="website">https://blueretail.example</field>
+        <field name="city">Sevilla</field>
+    </record>
+
+    <record id="partner_contact_blue_retail_group" model="res.partner">
+        <field name="name">Lucia Moreno</field>
+        <field name="parent_id" ref="partner_company_blue_retail_group"/>
+        <field name="email">lucia@blueretail.example</field>
+        <field name="phone">+34 955 500 502</field>
+        <field name="function">Commercial Manager</field>
+    </record>
+
+    <record id="crm_lead_rebranding_valencia" model="crm.lead">
+        <field name="type">opportunity</field>
+        <field name="name">Rebranding project for Valencia Coffee Lab</field>
+        <field name="partner_id" ref="partner_contact_valencia_coffee_lab"/>
+        <field name="user_id" ref="base.user_admin"/>
+        <field name="stage_id" ref="crm_stage_discovery_call"/>
+        <field name="expected_revenue">12000</field>
+        <field name="probability">25</field>
+        <field name="email_from">sofia@valenciacoffeelab.example</field>
+        <field name="phone">+34 960 100 102</field>
+        <field name="date_deadline">2026-07-20</field>
+        <field name="tag_ids" eval="[(6, 0, [ref('crm_tag_branding'), ref('crm_tag_high_value')])]"/>
+        <field name="x_design_service_type">brand_identity</field>
+        <field name="x_estimated_project_duration">6 weeks</field>
+        <field name="x_design_priority">high</field>
+        <field name="x_brief_summary">Cafe de especialidad que busca una identidad mas premium para su expansion a retail.</field>
+        <field name="description"><![CDATA[<p>Alcance inicial: estrategia de marca, sistema visual, menu boards y aplicaciones para empaque basico.</p>]]></field>
+    </record>
+
+    <record id="crm_lead_uxui_nova" model="crm.lead">
+        <field name="type">opportunity</field>
+        <field name="name">UX/UI redesign for Nova Architecture Studio</field>
+        <field name="partner_id" ref="partner_contact_nova_architecture_studio"/>
+        <field name="user_id" ref="base.user_admin"/>
+        <field name="stage_id" ref="crm_stage_needs_defined"/>
+        <field name="expected_revenue">18500</field>
+        <field name="probability">45</field>
+        <field name="email_from">daniel@novaarchitecture.example</field>
+        <field name="phone">+34 931 200 202</field>
+        <field name="date_deadline">2026-08-05</field>
+        <field name="tag_ids" eval="[(6, 0, [ref('crm_tag_ux_ui'), ref('crm_tag_web_design'), ref('crm_tag_high_value')])]"/>
+        <field name="x_design_service_type">ux_ui_design</field>
+        <field name="x_estimated_project_duration">8 weeks</field>
+        <field name="x_design_priority">medium</field>
+        <field name="x_brief_summary">Rediseno de la web corporativa y del flujo de captacion de proyectos B2B.</field>
+        <field name="description"><![CDATA[<p>El estudio necesita mejorar navegacion, presentacion de portfolio y conversion de formularios de contacto.</p>]]></field>
+    </record>
+
+    <record id="crm_lead_packaging_luna" model="crm.lead">
+        <field name="type">opportunity</field>
+        <field name="name">Packaging design for Luna Cosmetics</field>
+        <field name="partner_id" ref="partner_contact_luna_cosmetics"/>
+        <field name="user_id" ref="base.user_admin"/>
+        <field name="stage_id" ref="crm_stage_proposal_sent"/>
+        <field name="expected_revenue">9800</field>
+        <field name="probability">65</field>
+        <field name="email_from">paula@lunacosmetics.example</field>
+        <field name="phone">+34 911 300 302</field>
+        <field name="date_deadline">2026-07-28</field>
+        <field name="tag_ids" eval="[(6, 0, [ref('crm_tag_packaging'), ref('crm_tag_urgent')])]"/>
+        <field name="x_design_service_type">packaging_design</field>
+        <field name="x_estimated_project_duration">4 weeks</field>
+        <field name="x_design_priority">urgent</field>
+        <field name="x_brief_summary">Nueva linea de skincare con salida en temporada de verano y entrega cerrada.</field>
+        <field name="description"><![CDATA[<p>Propuesta enviada para naming visual, sistema de etiquetas y mockups para presentacion al distribuidor.</p>]]></field>
+    </record>
+
+    <record id="crm_lead_visual_identity_terra" model="crm.lead">
+        <field name="type">opportunity</field>
+        <field name="name">Event visual identity for Terra Events</field>
+        <field name="partner_id" ref="partner_contact_terra_events"/>
+        <field name="user_id" ref="base.user_admin"/>
+        <field name="stage_id" ref="crm_stage_negotiation"/>
+        <field name="expected_revenue">7300</field>
+        <field name="probability">80</field>
+        <field name="email_from">marta@terraevents.example</field>
+        <field name="phone">+34 944 400 402</field>
+        <field name="date_deadline">2026-07-10</field>
+        <field name="tag_ids" eval="[(6, 0, [ref('crm_tag_branding'), ref('crm_tag_urgent')])]"/>
+        <field name="x_design_service_type">brand_identity</field>
+        <field name="x_estimated_project_duration">3 weeks</field>
+        <field name="x_design_priority">urgent</field>
+        <field name="x_brief_summary">Identidad visual para una serie de eventos corporativos con piezas impresas y digitales.</field>
+        <field name="description"><![CDATA[<p>Cliente negociando ajustes de alcance para acreditaciones, escenario, social assets y kit de patrocinadores.</p>]]></field>
+    </record>
+
+    <record id="crm_lead_retainer_blue" model="crm.lead">
+        <field name="type">opportunity</field>
+        <field name="name">Monthly design retainer for Blue Retail Group</field>
+        <field name="partner_id" ref="partner_contact_blue_retail_group"/>
+        <field name="user_id" ref="base.user_admin"/>
+        <field name="stage_id" ref="crm_stage_won"/>
+        <field name="expected_revenue">24000</field>
+        <field name="probability">100</field>
+        <field name="email_from">lucia@blueretail.example</field>
+        <field name="phone">+34 955 500 502</field>
+        <field name="date_deadline">2026-07-01</field>
+        <field name="tag_ids" eval="[(6, 0, [ref('crm_tag_retainer'), ref('crm_tag_high_value')])]"/>
+        <field name="x_design_service_type">creative_retainer</field>
+        <field name="x_estimated_project_duration">12 months</field>
+        <field name="x_design_priority">high</field>
+        <field name="x_brief_summary">Retainer mensual para lanzamientos, campanas de retail y soporte creativo recurrente.</field>
+        <field name="description"><![CDATA[<p>Acuerdo ganado para piezas mensuales de trade marketing, banners ecommerce y creatividades para social ads.</p>]]></field>
+    </record>
+</data></odoo>
